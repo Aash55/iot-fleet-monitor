@@ -7,7 +7,7 @@ and a consumer scores every reading with an intrusion-detection model (Random Fo
 exported to ONNX) and writes it to Postgres. A React dashboard shows each device's status,
 a live chart, and the readings the model flagged as attacks. A device can also run in
 **prevent** mode (IPS): the API scores the reading before it replies and tells the gateway to
-block it. Built solo, deployed on free tiers.
+block it. I chose the features, the technology and the design, and used AI tools for the coding. Deployed on free tiers.
 
 - **Live app:** https://iot-fleet-monitor.vercel.app
 - **API health:** https://iot-fleet-monitor-api.onrender.com/status
